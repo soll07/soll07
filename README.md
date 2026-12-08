@@ -26,11 +26,31 @@ Workit 프로젝트로 우수상을 받았습니다.
 
 ## 기술
 
-| | |
-|---|---|
-| **실무에서 써본** | TIBCO BW · Apache Kafka · Confluent · Schema Registry · Kong · 3scale · OpenShift |
-| **프로젝트에서 써본** | Python · Pandas · SQL · MySQL · AWS · OpenAI API · RAG · Streamlit |
-| **지금 공부하는** | Kafka Connect · Spark · Apache Iceberg |
+**실무에서 써본**
+<br>
+![TIBCO](https://img.shields.io/badge/TIBCO_BW-0077C8?style=flat-square&logo=tibco&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Confluent](https://img.shields.io/badge/Confluent-0A1E3F?style=flat-square&logoColor=white)
+![Schema Registry](https://img.shields.io/badge/Schema_Registry-0A1E3F?style=flat-square)
+![Kong](https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white)
+![3scale](https://img.shields.io/badge/Red_Hat_3scale-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+
+**개인 실습으로 써본**
+<br>
+![Apache Iceberg](https://img.shields.io/badge/Apache_Iceberg-4E8EE9?style=flat-square)
+![Trino](https://img.shields.io/badge/Trino-DD00A1?style=flat-square&logo=trino&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**프로젝트에서 써본**
+<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 <br>
 
