@@ -1,51 +1,48 @@
 <!--타이틀 부분-->
 ![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=Dasol's%GitHub&fontSize=90)
 
-<!--내용 부분-->
-<h3 align="center">✨ Tech Stack ✨</h3>
-<!--<div align="center">
-  <img src="https://img.shields.io/badge/react-20232a.svg?style=for-the-badge&logo=react&logoColor=61DAFB" />&nbsp
-  <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=20232a" />&nbsp
-  <img src="https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />&nbsp
-</div>
+# 정다솔 · Data Platform Engineer
 
+> 시스템 사이에서 데이터를 옮기는 일을 3년 했고, 이제는 그 데이터가 모이고 쌓이는 곳을 만들려고 합니다.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffd35b" />&nbsp
-  <img src="https://img.shields.io/badge/tailwindcss-1daabb.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />&nbsp
-</div> 
--->
+```
+ [ SAP · DB · REST API ] ──▶ [ EAI / TIBCO BW ] ──▶ [ Kafka ] ──▶ [ Lakehouse ]
+        연계 대상                3년 2개월 실무        PoC · 클러스터 구축      지금 여기로 가는 중
+```
 
 <br>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />&nbsp
-  <img src="https://img.shields.io/badge/pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/numpy-4d77cf.svg?style=for-the-badge&logo=numpy&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/Matplotlib-11557c.svg?style=for-the-badge&logo=Matplotlib&logoColor=white" />&nbsp
-</div>
+## 지금까지 한 일
+
+**퓨처젠씨플래닛 — EAI 연계 개발·운영 (3년 2개월)**
+F&F, 제주항공, G마켓 프로젝트에서 SAP·DB·REST API 인터페이스를 만들고 운영했습니다.
+그 과정에서 Kafka·Schema Registry PoC, Confluent Kafka 3노드 구축과 롤링 업그레이드, Kong·Red Hat 3scale(OpenShift) API Gateway 구축까지 맡았습니다.
+
+**SK Networks Family AI 캠프 26기**
+데이터 수집부터 DB 설계, RAG 서비스, AWS 배포까지 서비스 하나를 처음부터 끝까지 만들어봤습니다.
+Workit 프로젝트로 우수상을 받았습니다.
 
 <br>
 
-<h3 align="center">📊 GitHub Stats</h3>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soll07&show_icons=true&theme=radical"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soll07&layout=compact"/>
-</div>
-<br>
+## 기술
 
-<h3 align="center">📚 Studying 📚</h3>
-
+| | |
+|---|---|
+| **실무에서 써본** | TIBCO BW · Apache Kafka · Confluent · Schema Registry · Kong · 3scale · OpenShift |
+| **프로젝트에서 써본** | Python · Pandas · SQL · MySQL · AWS · OpenAI API · RAG · Streamlit |
+| **지금 공부하는** | Kafka Connect · Spark · Apache Iceberg |
 
 <br>
 
-<h3 align="center">🛠 Tools 🛠</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/Notion-F3F3F3.svg?style=for-the-badge&logo=notion&logoColor=black" />&nbsp
-</div>
+## 프로젝트
 
+- **[Workit](https://github.com/soll07/Workit)** 🏆 — 교육청 SI 계약 검토 플랫폼 · AWS 인프라, DB·시스템 설계, 데이터 수집·전처리
+- **[Nolit](https://github.com/soll07/Nolit.git)** — 오프라인 게임 추천 서비스 · DB 구축, 데이터 전처리·임베딩
+- **[DermaLense](https://github.com/soll07/DermaLense.git)** — AI 스킨케어 성분 분석 · OCR 성분 스캐너, Streamlit UI
+- **[motor-chata](https://github.com/soll07/motor-chata)** — 자동차 리콜 정보 제공 사이트 · (담당 업무)
 
 <br>
+
+## 연락
+
+📧 tksemf075@gmail.com · 📝 [기술 포트폴리오](노션 링크)
